@@ -1,4 +1,3 @@
-*.bat -text
-*.ps1 -text
 *.tlk binary
 *.pcc binary
+*.bin binary
