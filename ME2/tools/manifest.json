@@ -1,0 +1,19 @@
+{
+  "name": "Українізатор Mass Effect 2 (Legendary Edition)",
+  "version": "0.1-test",
+  "date": "2026-12-12",
+  "files": [
+    {
+      "path": "CookedPCConsole/BIOGame_INT.tlk",
+      "sha256": "f9356ee321f90395f48ad8e224feddbe7ac37a2d027ac0f3bb1229d1bd8fbd4f",
+      "original_sha256": "f23c52036521a195ac80a6aa4ba5928e883766a466409fe39b72af7b24cd96d8",
+      "size": 1837294
+    },
+    {
+      "path": "CookedPCConsole/Startup_INT.pcc",
+      "sha256": "18723af4e5072eaaf459929e8b89197674499f917d60dab1b64d5a298b5ea8d5",
+      "original_sha256": "047bba83d5595c4b83a8a5280d64dc1a187c74bc444fb6e67f200c1191f333f8",
+      "size": 37662296
+    }
+  ]
+}
