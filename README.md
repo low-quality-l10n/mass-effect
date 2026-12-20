@@ -21,6 +21,8 @@
 
 Є окремі репліки для Шепард-жінки. У шрифт гри додано літери і, ї, є, ґ.
 
+Основою для глосарія (назви, терміни, імена) став [українізатор першої частини — «Українізатор для Mass Effect 1 Legendary Edition» від Oleh_Stream](https://steamcommunity.com/sharedfiles/filedetails/?id=3845496941). Дякуємо автору!
+
 Знайшли помилку? Напишіть в [Issues](https://github.com/low-quality-l10n/mass-effect/issues), бажано зі скриншотом.
 
 ## Встановлення
